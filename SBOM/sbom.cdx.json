@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Archive-Zip"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND Info-ZIP"
+          }
+        }
+      ],
+      "name": "perl-Archive-Zip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Archive-Zip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.68-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3adcf94d255ac3b7f050d629d464c8c0ec5b66dc42cc4da4e9254d6f1497ccc5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "04bdfc6c6fa777c7fda5be0dd99fe4a367c22005186f42f0da86c897d7d6ae17"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Archive-Zip@1.68-1",
+      "type": "library",
+      "version": "1.68-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "984e185d785baf6129c6e75f8eb44411745ac00bf6122fb1c8e822a3861ec650"
+        }
+      ],
+      "name": "Archive-Zip-1.68.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/P/PH/PHRED/Archive-Zip-1.68.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Archive-Zip-1.68.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Archive-Zip"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND Info-ZIP"
+          }
+        }
+      ],
+      "name": "perl-Archive-Zip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Archive-Zip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.68-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3adcf94d255ac3b7f050d629d464c8c0ec5b66dc42cc4da4e9254d6f1497ccc5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "04bdfc6c6fa777c7fda5be0dd99fe4a367c22005186f42f0da86c897d7d6ae17"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Archive-Zip@1.68-1",
+      "type": "library",
+      "version": "1.68-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

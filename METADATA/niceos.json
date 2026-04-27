@@ -1,0 +1,133 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-archive-zip:perl-archive-zip:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Compress::Raw::Zlib)",
+      "perl(Config)",
+      "perl(Cwd)",
+      "perl(Encode)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Basename)",
+      "perl(File::Copy)",
+      "perl(File::Find)",
+      "perl(File::Path)",
+      "perl(File::Spec) >= 0.80",
+      "perl(File::Spec::Unix)",
+      "perl(File::Temp)",
+      "perl(FileHandle)",
+      "perl(IO::File)",
+      "perl(IO::Seekable)",
+      "perl(Test::More) >= 0.88",
+      "perl(Time::Local)",
+      "perl(constant)",
+      "perl(integer)",
+      "perl(lib)",
+      "perl(strict)",
+      "perl(utf8)",
+      "perl(vars)",
+      "perl(warnings)",
+      "unzip",
+      "zip"
+    ],
+    "Requires": [
+      "perl(Exporter)",
+      "perl(File::Spec) >= 0.80",
+      "perl-Archive-Zip = 1.68-1",
+      "perl-Test-Harness",
+      "unzip",
+      "zip"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Archive-Zip@1.68-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "04bdfc6c6fa777c7fda5be0dd99fe4a367c22005186f42f0da86c897d7d6ae17",
+  "metadata_format": 2,
+  "package_dir": "perl-Archive-Zip",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Archive-Zip.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Archive-Zip-1.68.tar.gz",
+        "gost12": "6ddb627bb937bfad87a901fd26fa2316ac4b6a0a675dcb5fe959528d1419394e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Archive-Zip-1.68.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/P/PH/PHRED/Archive-Zip-1.68.tar.gz",
+        "sha256": "984e185d785baf6129c6e75f8eb44411745ac00bf6122fb1c8e822a3861ec650",
+        "size": 163490,
+        "token": "https://cpan.metacpan.org/authors/id/P/PH/PHRED/Archive-Zip-1.68.tar.gz",
+        "wanted": "Archive-Zip-1.68.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.68-1",
+    "gost12": "8b6938c31e3a440a945ddeefbc47201eb9c5f2d0d67abefeeb84dc42f3a496cd",
+    "license": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND Info-ZIP",
+    "name_tag": "perl-Archive-Zip",
+    "preprocessed_sha256": "c4ab8bb59a7eedc2c515eb1f0517dc3eb4c7116a14072f952ed2d7a99ef83678",
+    "release": "1",
+    "sha256": "3adcf94d255ac3b7f050d629d464c8c0ec5b66dc42cc4da4e9254d6f1497ccc5",
+    "summary": "Perl library for accessing Zip archives",
+    "url": "https://metacpan.org/release/Archive-Zip",
+    "version": "1.68"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Archive-Zip-1.68.tar.gz",
+      "gost12": "6ddb627bb937bfad87a901fd26fa2316ac4b6a0a675dcb5fe959528d1419394e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Archive-Zip-1.68.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/P/PH/PHRED/Archive-Zip-1.68.tar.gz",
+      "sha256": "984e185d785baf6129c6e75f8eb44411745ac00bf6122fb1c8e822a3861ec650",
+      "size": 163490,
+      "token": "https://cpan.metacpan.org/authors/id/P/PH/PHRED/Archive-Zip-1.68.tar.gz",
+      "wanted": "Archive-Zip-1.68.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Archive-Zip",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.68-1",
+    "name": "perl-Archive-Zip",
+    "release": "1",
+    "version": "1.68"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Archive-Zip.spec",
+    "gost12": "8b6938c31e3a440a945ddeefbc47201eb9c5f2d0d67abefeeb84dc42f3a496cd",
+    "preprocessed_sha256": "c4ab8bb59a7eedc2c515eb1f0517dc3eb4c7116a14072f952ed2d7a99ef83678",
+    "sha256": "3adcf94d255ac3b7f050d629d464c8c0ec5b66dc42cc4da4e9254d6f1497ccc5"
+  }
+}

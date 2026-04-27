@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-Archive-Zip",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.68-1",
+        "old": "1.68-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-Archive-Zip",
+        "old": "perl-Archive-Zip"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.68",
+        "old": "1.68"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "Archive-Zip-1.68.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "3adcf94d255ac3b7f050d629d464c8c0ec5b66dc42cc4da4e9254d6f1497ccc5",
+      "exists_in_core": true,
+      "new_sha256": "3adcf94d255ac3b7f050d629d464c8c0ec5b66dc42cc4da4e9254d6f1497ccc5",
+      "old_lock_sha256": "3adcf94d255ac3b7f050d629d464c8c0ec5b66dc42cc4da4e9254d6f1497ccc5"
+    },
+    "spec_file": "perl-Archive-Zip.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-Archive-Zip",
+  "run_id": "20260427T175349Z"
+}
